@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Truth or FUD — Rialo Edition</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <img src="asset/rialo-logo.png" alt="Rialo Logo" class="logo" />
+        <h1>Truth or FUD: Rialo Edition</h1>
+        <p class="subtitle">
+          10 random Rialo questions — <strong>Correct = +10</strong>,
+          <strong>Wrong = -5</strong>
+        </p>
+      </header>
+
+      <section id="start-screen" class="card center">
+        <h2>Ready to verify some truth?</h2>
+        <p class="lead">
+          Test your knowledge about Rialo — its tech, vision and use cases.
+        </p>
+        <div class="start-actions">
+          <button id="start-btn" class="btn primary">Start Game</button>
+          <button id="how-btn" class="btn ghost">How it works</button>
+        </div>
+        <div class="meta">
+          <span id="best-score">Best Score: —</span>
+        </div>
+      </section>
+
+      <section id="how-screen" class="card hidden">
+        <h3>How it works</h3>
+        <ul class="how-list">
+          <li>1 question per screen • 4 choices</li>
+          <li>10 random questions per game (out of 100)</li>
+          <li>Score: +10 correct, −5 wrong (score won’t go below 0)</li>
+          <li>Share your final score to X (Twitter)</li>
+        </ul>
+        <div class="center" style="margin-top: 12px">
+          <button id="how-back" class="btn">Back</button>
+        </div>
+      </section>
+
+      <section id="question-screen" class="card hidden">
+        <div class="top-row">
+          <div class="progress" aria-hidden="true">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+          <div class="score">🔎 <span id="score">0</span></div>
+        </div>
+
+        <div id="question-card" class="question-card">
+          <div id="qnum" class="qnum">Question 1 / 10</div>
+          <div id="question" class="question">Question text</div>
+          <div id="choices" class="choices" role="list"></div>
+        </div>
+
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+        <div class="controls">
+          <button id="next-btn" class="btn" disabled>Next</button>
+          <button id="quit-btn" class="btn ghost">Quit</button>
+        </div>
+      </section>
+
+      <section id="end-screen" class="card hidden center">
+        <div class="final-score-wrap">
+          <div class="final-score" id="final-score">0</div>
+          <div id="rank" class="rank">Rank: —</div>
+        </div>
+        <div class="end-cta">
+          <button id="play-again-btn" class="btn primary">Play Again</button>
+          <button id="share-btn" class="btn blue">Share on X</button>
+        </div>
+        <p class="small">Tip: Tag your post with <strong>@RialoHQ</strong></p>
+      </section>
+
+      <footer class="footer">
+        <small>Made by</small>
+        <a href="https://x.com/emperorbb7"> @EMPERORBB7</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
